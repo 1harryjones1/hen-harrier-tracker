@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:19:48Z",
+  "generated_at": "2026-12-14T23:22:56Z",
   "reports": {
     "ne_blog:https://naturalengland.blog.gov.uk/?p=7459": {
       "fetched_at": "2026-07-23T07:59:57Z",
@@ -264,6 +264,18 @@
       "report_id": "rpuk:http://raptorpersecutionuk.org/?p=68608",
       "source_name": "Raptor Persecution UK",
       "title": "Hen Harrier Action is raising money for more satellite tags in 2027"
+    },
+    "rpuk:http://raptorpersecutionuk.org/?p=68615": {
+      "fetched_at": "2026-12-14T23:22:56Z",
+      "link": "https://raptorpersecutionuk.org/2026/12/14/155-hen-harriers-confirmed-missing-or-illegally-killed-in-uk-since-2018-most-of-them-on-or-close-to-grouse-moors/",
+      "matched_bird_ids": [],
+      "matched_keywords": [
+        "harrier"
+      ],
+      "published_at": "2026-12-14T13:08:08Z",
+      "report_id": "rpuk:http://raptorpersecutionuk.org/?p=68615",
+      "source_name": "Raptor Persecution UK",
+      "title": "155 Hen Harriers confirmed ‘missing’ or illegally killed in UK since 2018, most of them on or close to grouse moors"
     }
   },
   "schema_version": 1
