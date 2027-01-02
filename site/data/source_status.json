@@ -1,16 +1,16 @@
 {
-  "checked_at": "2027-01-01T13:56:36Z",
+  "checked_at": "2027-01-02T12:37:31Z",
   "sources": {
     "arcgis_habitat_layers": {
-      "last_attempt_at": "2026-12-02T03:50:55Z",
+      "last_attempt_at": "2027-01-01T15:30:27Z",
       "last_detail": "3 layers discovered, 0 changed",
-      "last_success_at": "2026-12-02T03:50:55Z",
+      "last_success_at": "2027-01-01T15:30:27Z",
       "ok": true
     },
     "ne_blog": {
-      "last_attempt_at": "2027-01-01T13:56:35Z",
+      "last_attempt_at": "2027-01-02T12:37:31Z",
       "last_detail": "10 entries, 0 new harrier-relevant",
-      "last_success_at": "2027-01-01T13:56:35Z",
+      "last_success_at": "2027-01-02T12:37:31Z",
       "ok": true
     },
     "ne_hen_harrier_tags": {
@@ -20,9 +20,9 @@
       "ok": true
     },
     "rpuk_rss": {
-      "last_attempt_at": "2027-01-01T13:56:36Z",
+      "last_attempt_at": "2027-01-02T12:37:31Z",
       "last_detail": "10 entries, 0 new harrier-relevant",
-      "last_success_at": "2027-01-01T13:56:36Z",
+      "last_success_at": "2027-01-02T12:37:31Z",
       "ok": true
     }
   }

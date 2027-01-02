@@ -6,9 +6,9 @@
     "ok": true
   },
   "ne_blog": {
-    "last_attempt_at": "2027-01-01T13:56:35Z",
+    "last_attempt_at": "2027-01-02T12:37:31Z",
     "last_detail": "10 entries, 0 new harrier-relevant",
-    "last_success_at": "2027-01-01T13:56:35Z",
+    "last_success_at": "2027-01-02T12:37:31Z",
     "ok": true
   },
   "ne_hen_harrier_tags": {
@@ -18,9 +18,9 @@
     "ok": true
   },
   "rpuk_rss": {
-    "last_attempt_at": "2027-01-01T13:56:36Z",
+    "last_attempt_at": "2027-01-02T12:37:31Z",
     "last_detail": "10 entries, 0 new harrier-relevant",
-    "last_success_at": "2027-01-01T13:56:36Z",
+    "last_success_at": "2027-01-02T12:37:31Z",
     "ok": true
   }
 }
